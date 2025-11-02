@@ -1,0 +1,265 @@
+.nav-container {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.menu-toggle {
+    display: none;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+    nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 99;
+    }
+    nav ul.visible {
+        display: flex;
+    }
+    nav li {
+        margin: 15px 0;
+        text-align: center;
+    }
+}
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+}
+header h1 { font-size: 3rem; }
+header p { font-size: 1.2rem; }
+
+main {
+    padding: 20px;
+    font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem 1rem; /* espaçamento vertical e horizontal */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    width: 100%;
+    position: relative; /* deixa no fluxo natural */
+    bottom: 0; /* não é necessário, pode remover */
+    box-sizing: border-box; /* garante que padding não aumente a largura */
+}
+
+/* Se precisar de ajustes específicos para telas pequenas */
+@media (max-width: 768px) {
+    footer {
+        padding: 1.5rem 1rem;
+    }
+}
+
+.tabela-transparente {
+    border-collapse: collapse; /* Garante que bordas se unam */
+    width: 50%; /* Ajuste geral da tabela */
+    border-spacing: 0; /* Remove espaços entre células */
+}
+
+/* Remove o width geral que causa espaçamento desigual */
+.tabela-transparente td {
+    border: none;
+    height: 150px;
+    text-align: center;
+    vertical-align: middle;
+    padding: 0;
+    margin: 0;
+}
+
+/* Define largura fixa para todas as células da coluna 1 (td:nth-child(1)) */
+.tabela-transparente td:nth-child(1) {
+    width: 200px; /* ajusta conforme a largura desejada, por exemplo */
+}
+
+/* Define largura para as células da coluna 2 */
+.tabela-transparente td:nth-child(2) {
+    width: calc(50% - 200px); /* Para ocupar o resto do espaço da tabela */
+    padding-left: 0;  /* Remove possível espaçamento interno */
+}
+
+/* Ajusta as imagens para ocupar toda a célula da coluna 1 */
+.tabela-transparente td:nth-child(1) img {
+    width: 100%;   /* Ocupa a largura total da célula 1 */
+    height: 150px; /* Mantém a altura da célula */
+    object-fit: cover; /* Cobre toda a área da célula, mantendo proporção */
+}
+
+/* Estilo geral para o formulário */
+.signup-section {
+    max-width: 600px;
+    margin: 30px auto;
+    background: #f9f9fb;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.25);
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.signup-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #564a9e;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+/* Estilizando os fieldsets */
+fieldset {
+    border: none;
+    margin-bottom: 25px;
+    padding: 0;
+}
+
+/* Legendas dos fieldsets */
+legend {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #5a4d8b;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 5px;
+}
+
+/* Grupo de formulário: espaçamento e largura da label / input */
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #4b3f87;
+}
+
+/* Inputs, selects e textareas modernos */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="data"],
+input[type="cpf"],
+input[type="address"],
+input[type="cep"],
+input[type="cidade"],
+input[type="estado"],
+
+select,
+textarea {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1.8px solid #b3b3e1;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    font-family: inherit;
+    resize: vertical;
+    min-height: 38px;
+    background-color: white;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #564a9e;
+    outline: none;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.4);
+}
+
+/* Textareas maiores */
+textarea {
+    min-height: 80px;
+}
+
+/* Botão principal */
+.btn-primary {
+    display: block;
+    width: 100%;
+    background-color: #564a9e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    padding: 12px 0;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn-primary:hover {
+    background-color: #443977;
+}
+
+/* Mensagem de sucesso */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    border-radius: 7px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    display: none; /* inicialmente oculto, mostre via JS */
+    font-weight: 600;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .signup-section {
+        padding: 20px;
+        margin: 15px;
+    }
+    .btn-primary {
+        font-size: 1rem;
+        padding: 10px 0;
+    }
+}
